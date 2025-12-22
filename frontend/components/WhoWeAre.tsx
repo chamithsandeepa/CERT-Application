@@ -78,7 +78,7 @@ export default function WhoWeAre() {
                   key={value.id}
                   className="flex items-start gap-4 bg-[#FFF6ED] rounded-xl p-5"
                 >
-                  <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center flex-shrink-0">
+                  <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center shrink-0">
                     <IconComponent className="w-5 h-5 text-[#F28C28] fill-[#F28C28]" />
                   </div>
                   <div>
